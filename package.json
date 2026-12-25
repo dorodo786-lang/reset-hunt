@@ -1,0 +1,16 @@
+{
+  "name": "reset-hunt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --legal-comments=none --outfile=docs/game.js",
+    "test": "node test/paths.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource/jua": "5.3.1",
+    "esbuild": "0.25.12"
+  }
+}
